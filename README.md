@@ -16,3 +16,4 @@ Analyzed hundreds of thousands of raw e-commerce transaction records using **SQL
 ## Repository Files
 - `Cohort_Retention_heatmap.xlsx` — Excel PivotTable retention model and SQL cohort summary output
 - `Cohort_Heatmap.png` — Exported retention matrix visual
+- cohort_retention.sql — SQL query used to extract and aggregate monthly customer cohorts
